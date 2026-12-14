@@ -22,6 +22,20 @@
 	<string>1</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSSensorKitPrivacyPolicyURL</key>
+	<string>https://www.apple.com/legal/privacy/</string>
+	<key>NSSensorKitUsageDescription</key>
+	<string>This personal study records ambient light levels to adapt the app appearance between light and dark mode.</string>
+	<key>NSSensorKitUsageDetail</key>
+	<dict>
+		<key>SRSensorUsageAmbientLightSensor</key>
+		<dict>
+			<key>Description</key>
+			<string>Measures ambient illuminance so the app can display lux and switch its appearance.</string>
+			<key>Required</key>
+			<true/>
+		</dict>
+	</dict>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
