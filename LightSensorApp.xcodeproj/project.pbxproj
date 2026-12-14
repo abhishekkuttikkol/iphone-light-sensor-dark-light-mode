@@ -1,0 +1,257 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6804600B43F64766BA91DCCD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5B15D2E96A048CE8ED19080 /* ContentView.swift */; };
+		94CD31E08A2C43CD8FF70DC5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5122C4A9A32E4B74A1FCE322 /* Assets.xcassets */; };
+		DD51279ECA2D450689100AB1 /* LightSensorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2795CD113A7C4B8FA6234DBC /* LightSensorApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2795CD113A7C4B8FA6234DBC /* LightSensorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LightSensorApp.swift; sourceTree = "<group>"; };
+		290DAD3DFFD04CCD8A6E068C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		5122C4A9A32E4B74A1FCE322 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B5B15D2E96A048CE8ED19080 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FE592DBD3DB44785896A280D /* LightSensorApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LightSensorApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		545E54FF127E48ADA7A279AC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1CD0F271BB604216A83C7168 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		56778CD1683840F2928A8C31 /* LightSensorApp */ = {
+			isa = PBXGroup;
+			children = (
+				2795CD113A7C4B8FA6234DBC /* LightSensorApp.swift */,
+				B5B15D2E96A048CE8ED19080 /* ContentView.swift */,
+				5122C4A9A32E4B74A1FCE322 /* Assets.xcassets */,
+				290DAD3DFFD04CCD8A6E068C /* Info.plist */,
+			);
+			path = LightSensorApp;
+			sourceTree = "<group>";
+		};
+		976BF4EC774F4F20AEDF5D96 = {
+			isa = PBXGroup;
+			children = (
+				56778CD1683840F2928A8C31 /* LightSensorApp */,
+				1CD0F271BB604216A83C7168 /* Frameworks */,
+				A11F0A11A11F0A11A11F0A11 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A11F0A11A11F0A11A11F0A11 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FE592DBD3DB44785896A280D /* LightSensorApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D44F0D44D44F0D44D44F0D44 /* LightSensorApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E55F0E55E55F0E55E55F0E55 /* Build configuration list for PBXNativeTarget "LightSensorApp" */;
+			buildPhases = (
+				F66F0F66F66F0F66F66F0F66 /* Sources */,
+				545E54FF127E48ADA7A279AC /* Frameworks */,
+				A77F0A77A77F0A77A77F0A77 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LightSensorApp;
+			productName = LightSensorApp;
+			productReference = FE592DBD3DB44785896A280D /* LightSensorApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B88F0B88B88F0B88B88F0B88 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					D44F0D44D44F0D44D44F0D44 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = C99F0C99C99F0C99C99F0C99 /* Build configuration list for PBXProject "LightSensorApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 976BF4EC774F4F20AEDF5D96;
+			productRefGroup = A11F0A11A11F0A11A11F0A11 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D44F0D44D44F0D44D44F0D44 /* LightSensorApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A77F0A77A77F0A77A77F0A77 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				94CD31E08A2C43CD8FF70DC5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F66F0F66F66F0F66F66F0F66 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD51279ECA2D450689100AB1 /* LightSensorApp.swift in Sources */,
+				6804600B43F64766BA91DCCD /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B00F0B00B00F0B00B00F0B00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C11F0C11C11F0C11C11F0C11 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D22F0D22D22F0D22D22F0D22 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LightSensorApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.LightSensorApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E33F0E33E33F0E33E33F0E33 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LightSensorApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.personal.LightSensorApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C99F0C99C99F0C99C99F0C99 /* Build configuration list for PBXProject "LightSensorApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B00F0B00B00F0B00B00F0B00 /* Debug */,
+				C11F0C11C11F0C11C11F0C11 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E55F0E55E55F0E55E55F0E55 /* Build configuration list for PBXNativeTarget "LightSensorApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D22F0D22D22F0D22D22F0D22 /* Debug */,
+				E33F0E33E33F0E33E33F0E33 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B88F0B88B88F0B88B88F0B88 /* Project object */;
+}
